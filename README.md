@@ -58,8 +58,3 @@ It runs the two examples and prints the routing and the posts. Use
 
 - Tech topic in English: "AI in Healthcare"
 - General topic in Bengali: "Work-Life Balance"
-
-## Demo video
-
-Record the 2 to 3 minute demo by running the script and showing the inputs,
-the printed classification (the routing), and the final post for both examples.
